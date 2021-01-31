@@ -15,4 +15,4 @@ Some skill in electronics and programming will make it a software ride, but curi
 # Wiring the Arduino to LED matrix
 Connect the Arduino pins (using the provided wires) to the LED matrix according to the following diagram, if you use female-to-female cables - no soldering would be required. Alternatively - if you are using the optional breadboard - you would need a female-to-male wires.
 
-
+![Connecting arduino to LED matrix diagram](https://github.com/weiss-gal/OnAirSign/blob/master/docs/wiki_images/led_matrix_connection_diagram.svg)
