@@ -18,6 +18,8 @@ Connect the Arduino pins (using the provided wires) to the LED matrix according 
 ![Connecting arduino to LED matrix diagram](https://github.com/weiss-gal/OnAirSign/blob/master/docs/wiki_images/led_matrix_connection_diagram.svg)
 
 # Loading the firmware to the arduino board
+1. Download the arduino part code from here: [https://github.com/weiss-gal/OnAirSign-Arduino](https://github.com/weiss-gal/OnAirSign-Arduino)
+  - The simplest way would be to click the "Code" button at the top right corner and then "download ZIP" 
 
 # Getting the host (windows) application
 
