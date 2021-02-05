@@ -32,7 +32,7 @@ Connect the Arduino pins (using the provided wires) to the LED matrix according 
   - In the Arduino SDK click on _Tools_ -> _Processor_ and choose **ATmega328P (Old bootloader)** 
   - In the Arduino SDK click on _Tools_ -> _Port_ and choose the correct port. **Tip** - how do you find the correct port ? clicking on _Tools_ -> _Get board info_ will give you the board data if you choose the right USB port. Otherwise it would fail.
 5. Burn the firmware to the board
-- In the arduino SDK click on _File_ -> _Open..._ and choose the file **onairsign.ino** which should be in the code direcotry under ****
+- In the arduino SDK click on _File_ -> _Open..._ and choose the file **onairsign.ino** which should be in the code direcotry under **onairsign** directory
 
 # Getting the host (windows) application
 
