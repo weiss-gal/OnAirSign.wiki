@@ -20,8 +20,19 @@ Connect the Arduino pins (using the provided wires) to the LED matrix according 
 # Loading the firmware to the arduino board
 1. Download the arduino part code from here: [https://github.com/weiss-gal/OnAirSign-Arduino](https://github.com/weiss-gal/OnAirSign-Arduino)
   - The simplest way would be to click the "Code" button at the top right corner and then "download ZIP" 
+  - Extract the source code to any directory you choose.
 2. Download the arduino IDE from here: [https://www.arduino.cc/en/software](https://www.arduino.cc/en/software)
   - Don't forget to install 
+3. Install the LED matrix library 
+  - Open The Arduino SDK and go to _Tools_-> _Manage Libraries_
+  - look for MD_MAX72XX library
+  - install it by clicking _install_
+4. Set up your arduino board
+  - In the Arduino SDK click on _Tools_ -> _Board_ and choose **Arduino Nano** from the list (unless you are using another board)
+  - In the Arduino SDK click on _Tools_ -> _Processor_ and choose **ATmega328P (Old bootloader)** 
+  - In the Arduino SDK click on _Tools_ -> _Port_ and choose the correct port. **Tip** - how do you find the correct port ? clicking on _Tools_ -> _Get board info_ will give you the board data if you choose the right USB port. Otherwise it would fail.
+5. Burn the firmware to the board
+- In the arduino SDK click on _File_ -> _Open..._ and choose the file **onairsign.ino** which should be in the code direcotry under ****
 
 # Getting the host (windows) application
 
