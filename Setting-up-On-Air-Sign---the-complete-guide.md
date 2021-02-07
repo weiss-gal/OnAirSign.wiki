@@ -52,4 +52,12 @@ Connect the Arduino pins (using the provided wires) to the LED matrix according 
 We're ready - let's start ! 
 1. Make sure that the arduino is connected by USB (close the Arduino SDK if you haven't done so)
 2. Start the host program by double clicking OnAirSign.exe or the shortcut you created
-3. You should get the following program window: ![Host program image](docs/wiki_images/host_program_image.png)
+3. You should get the following program window: 
+<br> ![Host program image](https://github.com/weiss-gal/OnAirSign/blob/master/docs/wiki_images/host_program_image.png)
+
+## That's it
+The program will now look for the arduino, it can take up to 10 seconds. When it does, the label near _LED Display_ will change to _Connected_. The _Playback Status_ and _Microphone Status_ shows what is going on on your computer. If the Arduino is connected the same status will be shown on the LED matrix
+- Whenever your speaker (or headset) is playing the _Playback Status_ will change to _Streaming_ and the LED matrix will show an activity animation next to the speaker symbol. 
+- Whenever your microphone is recording the _Microphone Status_ will change to _Streaming_ and the LED matrix will show and activity animation next to the microphone symbol.
+<br> **Now you can finally work from home knowing that your family members are aware of your status and avoid interrupting**. 
+
