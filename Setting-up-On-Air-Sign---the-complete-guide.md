@@ -38,7 +38,7 @@ Connect the Arduino pins (using the provided wires) to the LED matrix according 
 1. Download the Host part code from here: [https://github.com/weiss-gal/OnAirSign](https://github.com/weiss-gal/OnAirSign)
   - The simplest way would be to click the "Code" button at the top right corner and then "download ZIP" 
   - Extract the source code to any directory you choose.
-2. Download Visual Studio from [https://visualstudio.microsoft.com/downloads/](). The _Community Edition_ is good enough
+2. Download Visual Studio from [https://visualstudio.microsoft.com/downloads/](). The _Community Edition_ is sufficient (and free)
 3. Open Visual Studio and choose _Open a project or solution_. 
 4. In the file menu that will be opened go to the correct directory (the one from step 1) and choose the file _OnAirSign.sln_.
 5. Build the solution: _Build_ -> _Build Solution_ or just press F6
