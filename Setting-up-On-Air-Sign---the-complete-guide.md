@@ -33,7 +33,7 @@ Connect the Arduino pins (using the provided wires) to the LED matrix according 
   - In the Arduino SDK click on _Tools_ -> _Port_ and choose the correct port. **Tip** - how do you find the correct port ? clicking on _Tools_ -> _Get board info_ will give you the board data if you choose the right USB port. Otherwise it would fail.
 5. Burn the firmware to the board
 - In the arduino SDK click on _File_ -> _Open..._ and choose the file **onairsign.ino** which should be in the code direcotry under **onairsign** directory
-
+- On the toolbar click on the _Upload_ (Normally looks like a right-facing arrow) button or press ctrl+u. The SDK will build and load the Arduino firmware. Make sure that you get the _Done uploading_ message on the Status strip (between the editor window and the output window)
 # Getting the host (windows) application
 
 # Let's start
