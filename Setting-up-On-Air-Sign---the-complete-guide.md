@@ -35,5 +35,21 @@ Connect the Arduino pins (using the provided wires) to the LED matrix according 
 - In the arduino SDK click on _File_ -> _Open..._ and choose the file **onairsign.ino** which should be in the code direcotry under **onairsign** directory
 - On the toolbar click on the _Upload_ (Normally looks like a right-facing arrow) button or press ctrl+u. The SDK will build and load the Arduino firmware. Make sure that you get the _Done uploading_ message on the Status strip (between the editor window and the output window)
 # Getting the host (windows) application
-
+1. Download the Host part code from here: [https://github.com/weiss-gal/OnAirSign](https://github.com/weiss-gal/OnAirSign)
+  - The simplest way would be to click the "Code" button at the top right corner and then "download ZIP" 
+  - Extract the source code to any directory you choose.
+2. Download Visual Studio from [https://visualstudio.microsoft.com/downloads/](). The _Community Edition_ is good enough
+3. Open Visual Studio and choose _Open a project or solution_. 
+4. In the file menu that will be opened go to the correct directory (the one from step 1) and choose the file _OnAirSign.sln_.
+5. Build the solution: _Build_ -> _Build Solution_ or just press F6
+6. The host program will be built in <Your directory>/bin/Release and will include at least 3 files:
+- OnAirSign.exe
+- OnAirSign.exe.config
+- OnAirSign.pdb
+<br>for your convenience you can copy these files to any directory and then create a shortcut by doing right-click on OnAirSign.exe and choose _Pin to start_ from the context menu.
+ 
 # Let's start
+We're ready - let's start ! 
+1. Make sure that the arduino is connected by USB (close the Arduino SDK if you haven't done so)
+2. Start the host program by double clicking OnAirSign.exe or the shortcut you created
+3. You should get the following program window: ![Host program image](docs/wiki_images/host_program_image.png)
