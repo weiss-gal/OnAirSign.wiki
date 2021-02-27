@@ -3,7 +3,7 @@
 Start here if you are looking to set up your own On Air Sign
 # Prerequisites 
 ## Skills
-Some skill in electronics and programming will make it a software ride, but curiosity and resourcefulness can be enough
+Some skill in electronics and programming will make it a swift ride, but curiosity and resourcefulness can be enough
 ## Software requirements
 * A computer running windows 10 (Windows 8.1 may work as well, but I haven't tested that)
 ## Hardware requirements
