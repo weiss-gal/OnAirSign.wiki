@@ -1,6 +1,5 @@
-**Under construction**
 
-Start here if you are looking to set up your own On Air Sign
+***Start here if you are looking to set up your own On Air Sign***
 # Prerequisites 
 ## Skills
 Some skill in electronics and programming will make it a swift ride, but curiosity and resourcefulness can be enough
